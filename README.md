@@ -38,9 +38,9 @@ Este repositorio forma parte del marco docente de estructura de datos y algoritm
 
 Los estudiantes editan esta sección para agregar sus nombres, correos electrónicos de Uniandes y especificar qué funcionalidad de proyecto implementarán.
 
-1. Nombre del estudiante No. 1, Correo electrónico del estudiante No. 1 Uniandes, Funcionalidad propiedad del estudiante No. 1.
-1. Nombre del estudiante No. 2, Correo electrónico del estudiante No. 2 Uniandes, Funcionalidad propiedad del estudiante No. 2.
-1. Nombre del estudiante No. 3, Correo electrónico del estudiante No. 3 Uniandes, Funcionalidad propiedad del estudiante No. 3.
+1. Antonio Soto, a.soto@uniandes.edu.co, 202521754
+2. Jorge Andres Abril Giraldo, j.abrilg@uniandes.edu.co, 202511625
+3. Jose Tomas Cristancho Herrera, j.christanchoh@uniandes.edu.co,202415311
 
 [Volver al inicio](#laboratorio-1)
 
